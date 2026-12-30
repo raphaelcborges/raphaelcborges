@@ -1,11 +1,11 @@
-# Oi, eu sou o Raphael
+# Oi, eu sou o Raphael 
 
-Estudante de Engenharia de Controle e Automação na **UFMG** e desenvolvedor.
-Pesquiso **inteligência artificial para saúde** no CIIA/UFMG e gosto de transformar dados em coisas que dá pra ver e usar.
+Estudante de Engenharia de Controle e Automação na **UFMG** e desenvolvedor estagiário na **Attrus**, onde trabalho com **Elixir e Phoenix**.
+Também pesquiso **inteligência artificial para saúde** no CIIA/UFMG e gosto de transformar dados em coisas que dá pra ver e usar.
 
 ### Stack
 
-![Python, TypeScript, React, Node.js, C++](https://skillicons.dev/icons?i=py,ts,react,nodejs,cpp)
+![Python, Elixir, TypeScript, React, Node.js, C++](https://skillicons.dev/icons?i=py,elixir,ts,react,nodejs,cpp)
 
 ### Projetos
 
