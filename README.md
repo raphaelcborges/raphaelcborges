@@ -1,23 +1,31 @@
-# Oi, eu sou o Raphael 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="banner-dark.svg">
+  <img src="banner-light.svg" alt="Raphael de Campos Borges" width="100%">
+</picture>
 
-Estudante de Engenharia de Controle e Automação na **UFMG** e desenvolvedor estagiário na **Attrus**, onde trabalho com **Elixir e Phoenix**.
-Também pesquiso **inteligência artificial para saúde** no CIIA/UFMG e gosto de transformar dados em coisas que dá pra ver e usar.
+Estudante de Engenharia de Controle e Automação na **UFMG** e desenvolvedor estagiário na **Attrus**, onde trabalho com **Elixir e Phoenix**. Também pesquiso **inteligência artificial para saúde** no CIIA/UFMG e gosto de transformar dados em coisas que dá pra ver e usar.
 
-### Stack
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=py,elixir,ts,react,nodejs,cpp&theme=dark">
+  <img src="https://skillicons.dev/icons?i=py,elixir,ts,react,nodejs,cpp&theme=light" alt="Python, Elixir, TypeScript, React, Node.js e C++">
+</picture>
 
-![Python, Elixir, TypeScript, React, Node.js, C++](https://skillicons.dev/icons?i=py,elixir,ts,react,nodejs,cpp)
+## Open source: placas RTX no macOS
 
-### Projetos
+O [**nvidia-macos-driver-nvk**](https://github.com/HighDelay/nvidia-macos-driver-nvk) é um driver feito pela comunidade que permite usar placas NVIDIA modernas, como as RTX, em Hackintosh. Ele implementa o **Metal**, a API gráfica da Apple, em placas que o macOS não suporta.
 
-- 📊 [**PokéStats Lab**](https://github.com/raphaelcborges/PokeStats-Lab): investigação estatística de Pokémon, com pipeline em Python/Pandas e interface em Next.js
-- 📺 [**Armário dos Animes**](https://github.com/raphaelcborges/anillist): junta as listas de anime dos meus amigos no AniList e no MyAnimeList em um [site](https://raphaelcborges.github.io/anillist/) e uma planilha que se atualizam sozinhos
-- 🚁 [**Drone Delivery System**](https://github.com/raphaelcborges/drone-delivery-system): simulador de entregas por drone com alocação de voos e cálculo de rota, em NestJS e PostgreSQL
+No meu notebook com RTX 3050, o Premiere Pro fechava sempre que tentava abrir uma sequência. Rastreei o problema até a camada Metal do driver:
 
-### Open source
+- **Causa:** o Premiere pedia ao Metal um buffer maior que a memória que ele realmente tinha mapeado. O driver não conseguia importar essa memória, caía em uma cópia de reserva e lia além do limite.
+- **Correção:** o driver agora verifica quanta memória pode ser lida, copia só essa parte e preenche o resto com zeros.
+- **Resultado:** abrir sequências, cortar, reproduzir e exportar voltaram a funcionar. A correção foi aceita no projeto no [**PR #82**](https://github.com/HighDelay/nvidia-macos-driver-nvk/pull/82).
 
-- 🔧 [**Driver NVIDIA para macOS**](https://github.com/HighDelay/nvidia-macos-driver-nvk/pull/82): corrigi uma leitura fora do buffer que fazia o Premiere Pro fechar ao abrir uma sequência
+## Projetos
 
-### Em desenvolvimento
+| Projeto | O que é | Feito com |
+| :-- | :-- | :-- |
+| [**PokéStats Lab**](https://github.com/raphaelcborges/PokeStats-Lab) | Investigação estatística de Pokémon: valores únicos, perfis por tipo e relações entre características | Python, Pandas, Next.js |
+| [**Armário dos Animes**](https://github.com/raphaelcborges/anillist) | Junta as listas de anime dos meus amigos em um [site](https://raphaelcborges.github.io/anillist/) e uma planilha que se atualizam sozinhos | Python, GraphQL, GitHub Actions |
+| [**Drone Delivery System**](https://github.com/raphaelcborges/drone-delivery-system) | Simulador de entregas por drone, com alocação de voos e cálculo de rota | NestJS, TypeScript, PostgreSQL |
 
-- 🎧 **Fonezim**: app que recomenda fones de ouvido a partir de como, quando e onde a pessoa vai usar
-- ⚽ **FutBoxd**: um Letterboxd de futebol
+**Em desenvolvimento:** Fonezim, um app que recomenda fones de ouvido pelo uso de cada pessoa, e FutBoxd, um Letterboxd de futebol.
